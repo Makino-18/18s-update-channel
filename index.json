@@ -8,9 +8,9 @@
     }
   },
   "app": {
-    "build": "20261230-5",
-    "url": "https://makino-18.github.io/18s-update-channel/blobs/1b3bf9f9bb442368354f7aebf46ad90097b143b678fc3a24fdf63377a2f65ece.bin",
-    "sha256": "1b3bf9f9bb442368354f7aebf46ad90097b143b678fc3a24fdf63377a2f65ece",
-    "size": 4968448
+    "build": "20261230-6",
+    "url": "https://makino-18.github.io/18s-update-channel/blobs/751431363735bd1b535ebeeb67ca4b253365988bf0e0ab912f12b2b16fa713ed.bin",
+    "sha256": "751431363735bd1b535ebeeb67ca4b253365988bf0e0ab912f12b2b16fa713ed",
+    "size": 4976128
   }
 }
