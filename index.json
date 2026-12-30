@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "channels": {
+    "basic": {
+      "build": "20261230-1",
+      "manifest": "https://makino-18.github.io/18s-update-channel/manifest-basic-20261230-1.json",
+      "baseUrl": "https://makino-18.github.io/18s-update-channel/blobs"
+    }
+  }
+}
