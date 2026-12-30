@@ -1,0 +1,9 @@
+# 本地临时文件
+*.tmp
+*.part
+Thumbs.db
+.DS_Store
+
+# 绝不能进仓库（作者私钥等）
+*.key
+license-private*
