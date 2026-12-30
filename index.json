@@ -6,5 +6,11 @@
       "manifest": "https://makino-18.github.io/18s-update-channel/manifest-basic-20261230-1.json",
       "baseUrl": "https://makino-18.github.io/18s-update-channel/blobs"
     }
+  },
+  "app": {
+    "build": "20261230-3",
+    "url": "https://makino-18.github.io/18s-update-channel/blobs/4ed74b8aa43dbe094d37ecfad0ede264c9a9cf6366735c46d8605db8858a65e9.bin",
+    "sha256": "4ed74b8aa43dbe094d37ecfad0ede264c9a9cf6366735c46d8605db8858a65e9",
+    "size": 12730368
   }
 }
